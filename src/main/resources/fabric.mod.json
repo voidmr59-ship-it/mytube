@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mytube",
+  "version": "1.0.0",
+  "name": "MyTube",
+  "description": "Press Y to watch YouTube.",
+  "environment": "client",
+  "entrypoints": { "client": ["mytube.MyTube"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*", "mcef": "*" }
+}
